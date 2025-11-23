@@ -1,0 +1,3 @@
+@echo off
+echo Running Student Attendance System...
+java -cp "bin;lib\postgresql-42.7.8.jar;lib\flatlaf-3.4.jar" com.attendance.Main
